@@ -24,7 +24,7 @@ const yr=$('#yr'); if(yr) yr.textContent=new Date().getFullYear();
 
 /* Set a pixel ID here to load that tag. Leave blank until the account is ready. */
 const META_PIXEL_ID='';
-const TIKTOK_PIXEL_ID='';
+const TIKTOK_PIXEL_ID='DC64RFBC77U0CTGD13D0';
 
 function loadMetaPixel(id){
   if(!id||window.fbq) return;
